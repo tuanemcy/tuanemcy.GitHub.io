@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Folow.vn - Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f9f9f9; color: #333;
+    }
+    header {
+      background: #222; color: white;
+      padding: 20px; text-align: center;
+    }
+    nav {
+      background: #444; text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white; margin: 0 15px; text-decoration: none;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+      padding: 40px; text-align: center;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #007bff; color: white;
+      border-radius: 5px; text-decoration: none;
+      font-size: 16px;
+    }
+    .btn:hover { background: #0056b3; }
+    footer {
+      background: #222; color: #ccc;
+      text-align: center; padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌟 Folow.vn</h1>
+    <p>Trang web demo miễn phí bằng GitHub Pages</p>
+  </header>
+
+  <nav>
+    <a href="#">Trang chủ</a>
+    <a href="#">Dịch vụ</a>
+    <a href="#">Liên hệ</a>
+  </nav>
+
+  <section>
+    <h2>Gói dịch vụ</h2>
+    <p>Bạn có thể thử bấm nút bên dưới để giả lập thanh toán.</p>
+    <button class="btn" onclick="buyPackage()">💳 Mua gói 10k</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Folow.vn | Demo bằng ❤️ và GitHub Pages</p>
+  </footer>
+
+  <script>
+    function buyPackage() {
+      alert("Bạn vừa chọn gói 10k!\n(Tính năng thanh toán thật sẽ tích hợp sau.)");
+    }
+  </script>
+</body>
+</html>
